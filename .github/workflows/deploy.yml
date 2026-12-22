@@ -18,7 +18,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: '16'  # Cambia la versión según lo que uses
+          node-version: '22'
 
       # 3. Instala las dependencias y construye el proyecto
       - name: Install dependencies and build
