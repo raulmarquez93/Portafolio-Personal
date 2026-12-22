@@ -14,3 +14,7 @@ updates:
         applies-to: version-updates
         patterns: ["*"]
         update-types: [minor, patch]
+      dependencias-major:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: [major]
